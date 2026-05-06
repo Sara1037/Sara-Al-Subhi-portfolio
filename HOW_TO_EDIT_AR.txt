@@ -1,0 +1,5 @@
+طريقة تعديل الموقع لاحقاً:
+1) إضافة مشروع جديد: افتحي index.html، ابحثي عن قسم projects، انسخي project-card وغيري الاسم والوصف.
+2) تغيير السيرة الذاتية: ضعي CV الجديد داخل assets وسميه Sara_Alsubhi_CV.pdf.
+3) إضافة شهادة: ضعي PDF داخل assets، ثم انسخي cert-card داخل certificates.
+4) مشاريع تقوي الموقع: SOC Log Analysis، Wireshark Case Study، GRC Risk Register، AI Security Mini Lab.
